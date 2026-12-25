@@ -24,7 +24,7 @@ const content = {
   fr: {
     eyebrow: "METABO AI",
     title: "Politique de confidentialité",
-    updated: "Dernière mise à jour : 26 mars 2026",
+    updated: "Dernière mise à jour : 25 décembre 2026",
     sections: [
       {
         heading: null,
@@ -35,20 +35,20 @@ const content = {
         body: "METABO AI accède, avec votre autorisation explicite, aux données de santé issues d'Apple Santé : sommeil, fréquence cardiaque, variabilité de la fréquence cardiaque (VFC), activité physique et autres indicateurs de bien-être que vous choisissez de partager.",
       },
       {
-        heading: "2. Traitement local — aucun serveur",
-        body: "Toutes les données de santé sont traitées exclusivement sur votre appareil. Aucune donnée de santé ne quitte votre iPhone. METABO AI ne dispose d'aucun serveur pour stocker, recevoir ou analyser vos données personnelles de santé.",
+        heading: "2. Analyse locale et partage volontaire",
+        body: "L’app calcule vos indicateurs sur votre iPhone et y conserve un historique local. La vue des scores couvre 14 jours. Les comparaisons personnelles portent sur 30 jours et certaines références utilisent jusqu’à 90 jours de mesures disponibles. Si vous choisissez d’exporter ou de partager un bilan, vérifiez son contenu et sa destination avant de confirmer. Les widgets peuvent afficher des indicateurs sur votre écran d’accueil.",
       },
       {
-        heading: "3. Données non collectées",
-        body: "METABO AI ne collecte pas, ne stocke pas et ne partage pas vos données de santé avec des tiers. Nous n'utilisons pas de traceurs publicitaires. Nous ne vendons aucune donnée.",
+        heading: "3. Publicité et préférences",
+        body: "La version gratuite peut afficher des annonces Google AdMob. Selon la configuration et vos choix, Google peut traiter des informations techniques comme l’adresse IP, des identifiants de l’appareil, des diagnostics et des interactions avec les annonces pour diffuser et mesurer la publicité. METABO AI ne transmet pas vos mesures Apple Santé à AdMob. Lorsque Google propose de modifier vos choix, ouvrez les options de confidentialité dans les réglages de METABO AI.",
       },
       {
         heading: "4. Permissions demandées",
         body: "L'application vous demande l'accès à Apple Santé uniquement pour afficher vos indicateurs dans l'interface METABO AI. Vous pouvez à tout moment modifier ou révoquer ces permissions depuis les Réglages de votre iPhone.",
       },
       {
-        heading: "5. Abonnements et paiements",
-        body: "Les abonnements METABO+ sont gérés exclusivement via l'App Store d'Apple. METABO AI n'a accès à aucune information bancaire ou de paiement. Apple gère l'ensemble de la transaction selon ses propres conditions.",
+        heading: "5. Abonnements et achats",
+        body: "Apple traite les paiements sur l’App Store. RevenueCat utilise un identifiant d’application pseudonyme et l’historique des achats pour vérifier, activer et restaurer les droits METABO+. METABO AI ne reçoit pas vos coordonnées bancaires et ne transmet pas vos mesures Santé à RevenueCat.",
       },
       {
         heading: "6. Mineurs",
@@ -73,7 +73,7 @@ const content = {
   en: {
     eyebrow: "METABO AI",
     title: "Privacy Policy",
-    updated: "Last updated: March 26, 2026",
+    updated: "Last updated: December 25, 2026",
     sections: [
       {
         heading: null,
@@ -84,20 +84,20 @@ const content = {
         body: "METABO AI accesses, with your explicit permission, health data from Apple Health: sleep, heart rate, heart rate variability (HRV), physical activity, and other wellness indicators you choose to share.",
       },
       {
-        heading: "2. Local processing — no server",
-        body: "All health data is processed exclusively on your device. No health data ever leaves your iPhone. METABO AI has no server to store, receive, or analyze your personal health data.",
+        heading: "2. Local analysis and sharing",
+        body: "The app calculates your metrics on your iPhone and stores local history. The score view covers 14 days. Personal comparisons cover 30 days and some baselines use up to 90 days of available measurements. If you choose to export or share a report, review the content and destination before confirming. Widgets can display metrics on your Home Screen.",
       },
       {
-        heading: "3. Data not collected",
-        body: "METABO AI does not collect, store, or share your health data with third parties. We use no advertising trackers. We sell no data.",
+        heading: "3. Ads and preferences",
+        body: "The free version may show Google AdMob ads. Depending on configuration and your choices, Google may process technical information such as IP addresses, device identifiers, diagnostics and ad interactions to serve and measure ads. METABO AI does not send Apple Health measurements to AdMob. When Google offers a way to update your choices, open the privacy options in METABO AI settings.",
       },
       {
         heading: "4. Permissions requested",
         body: "The app requests access to Apple Health solely to display your metrics in the METABO AI interface. You can modify or revoke these permissions at any time from your iPhone Settings.",
       },
       {
-        heading: "5. Subscriptions and payments",
-        body: "METABO+ subscriptions are managed exclusively through Apple's App Store. METABO AI has no access to any banking or payment information. Apple handles the entire transaction under its own terms.",
+        heading: "5. Subscriptions and purchases",
+        body: "Apple handles App Store payments. RevenueCat uses a pseudonymous app user ID and purchase history to verify, activate and restore METABO+ access. METABO AI does not receive your bank details or send your Health measurements to RevenueCat.",
       },
       {
         heading: "6. Minors",
