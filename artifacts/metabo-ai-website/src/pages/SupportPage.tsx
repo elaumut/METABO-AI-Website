@@ -101,7 +101,9 @@ export default function SupportPage({ lang, toggleLang }: SupportPageProps) {
               {c.contactHeading}
             </h2>
             <p style={{ fontSize: 15, color: "hsl(215 15% 45%)", lineHeight: 1.7, marginBottom: 24 }}>
-              {c.contactBody}
+              {c.contactBody}{" "}
+              {lang === "fr" ? "N’envoyez aucune donnée de santé. Nous utilisons vos coordonnées et votre message pour traiter la demande jusqu’à sa clôture, sauf obligation de conservation ou litige." : "Do not send health data. We use your contact details and message to handle the request until it is closed, except for legal retention or disputes."}{" "}
+              <a href="/privacy" style={{textDecoration:"underline"}}>{lang === "fr" ? "Vos droits" : "Your rights"}</a>
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
               <a
@@ -167,6 +169,9 @@ export default function SupportPage({ lang, toggleLang }: SupportPageProps) {
               {c.legalHeading}
             </h2>
             <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+              <a href="https://apps.apple.com/account/subscriptions" style={linkStyle}>
+                {lang === "fr" ? "Gérer ou résilier METABO+" : "Manage or cancel METABO+"}
+              </a>
               <a href="/privacy" style={linkStyle}>
                 <span style={{ fontSize: 12, opacity: 0.6 }}>&#8594;</span>
                 {c.privacy}

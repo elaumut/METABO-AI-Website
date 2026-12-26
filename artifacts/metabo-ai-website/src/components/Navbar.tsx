@@ -26,9 +26,9 @@ export default function Navbar({ t, lang, toggleLang }: NavbarProps) {
   }, [open]);
 
   const navLinks = [
-    { label: t.features, href: "#features" },
-    { label: t.howItWorks, href: "#how-it-works" },
-    { label: t.premium, href: "#premium" },
+    { label: t.features, href: "/#features" },
+    { label: t.howItWorks, href: "/#how-it-works" },
+    { label: t.premium, href: "/#premium" },
     { label: t.privacy, href: "/privacy" },
   ];
 
