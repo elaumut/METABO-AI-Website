@@ -34,12 +34,12 @@ const content: Record<Lang, { eyebrow: string; title: string; updated: string; i
   fr: {
     eyebrow: "METABO AI",
     title: "Conditions d'utilisation",
-    updated: "Dernière mise à jour : 26 mars 2026",
+    updated: "Dernière mise à jour : 26 décembre 2026",
     intro: "Les présentes Conditions d'utilisation régissent l'accès et l'utilisation du site web METABO AI, de l'application mobile METABO AI et des services associés. En accédant au site ou en utilisant l'application, vous acceptez les présentes conditions. Si vous n'acceptez pas ces conditions, vous ne devez pas utiliser le service.",
     sections: [
       {
         heading: "1. Éditeur du service",
-        body: "ELA UMUT — 23 boulevard Charles Gautier — 44800 Saint-Herblain — France\nTéléphone : 07 61 80 46 31 — E-mail : support@metabo-ai.com — Site : metabo-ai.com — SIRET : 48245759500049",
+        body: "Umut ELA EI — 23 boulevard Charles Gautier — 44800 Saint-Herblain — France\nTéléphone : 07 61 80 46 31 — E-mail : support@metabo-ai.com — Site : metabo-ai.com — SIRET : 48245759500049",
       },
       {
         heading: "2. Objet du service",
@@ -47,7 +47,7 @@ const content: Record<Lang, { eyebrow: string; title: string; updated: string; i
       },
       {
         heading: "3. Accès au service",
-        body: "Le service est accessible depuis un iPhone compatible. L'éditeur s'efforce d'assurer un accès normal au service, sans garantie de disponibilité continue. L'éditeur peut suspendre, limiter ou interrompre tout ou partie du service, notamment pour maintenance, mise à jour ou sécurité.",
+        body: "L’application est destinée aux personnes de 17 ans et plus. Le service est accessible depuis un iPhone compatible. L'éditeur s'efforce d'assurer un accès normal au service, sans garantie de disponibilité continue. L'éditeur peut suspendre, limiter ou interrompre tout ou partie du service, notamment pour maintenance, mise à jour ou sécurité.",
       },
       {
         heading: "4. Conditions d'utilisation de l'application",
@@ -65,7 +65,9 @@ const content: Record<Lang, { eyebrow: string; title: string; updated: string; i
       },
       {
         heading: "6. Abonnement METABO+",
-        body: "Certaines fonctionnalités sont proposées dans le cadre d'une offre payante METABO+. Les prix, durées, modalités de facturation, renouvellement et résiliation sont indiqués au moment de la souscription via l'App Store. Les abonnements souscrits via Apple sont soumis aux règles et conditions de l'App Store.",
+        body: "Les abonnements mensuels ou annuels sont facturés par Apple au tarif affiché avant confirmation. Ils se renouvellent automatiquement sauf résiliation. Sur iPhone, ouvrez Réglages → votre nom → Abonnements → METABO AI. Supprimer l’application ne résilie pas l’abonnement. ",
+        linkText: "Gérer ou résilier METABO+ chez Apple",
+        linkHref: "https://apps.apple.com/account/subscriptions",
       },
       {
         heading: "7. Informations fournies par l'application",
@@ -114,12 +116,12 @@ const content: Record<Lang, { eyebrow: string; title: string; updated: string; i
   en: {
     eyebrow: "METABO AI",
     title: "Terms of Use",
-    updated: "Last updated: March 26, 2026",
+    updated: "Last updated: December 26, 2026",
     intro: "These Terms of Use govern access to and use of the METABO AI website, the METABO AI mobile app, and associated services. By accessing the site or using the app, you accept these terms. If you do not accept these terms, you must not use the service.",
     sections: [
       {
         heading: "1. Publisher",
-        body: "ELA UMUT — 23 boulevard Charles Gautier — 44800 Saint-Herblain — France\nPhone: +33 7 61 80 46 31 — Email: support@metabo-ai.com — Website: metabo-ai.com — SIRET: 48245759500049",
+        body: "Umut ELA EI — 23 boulevard Charles Gautier — 44800 Saint-Herblain — France\nPhone: +33 7 61 80 46 31 — Email: support@metabo-ai.com — Website: metabo-ai.com — SIRET: 48245759500049",
       },
       {
         heading: "2. Purpose of the service",
@@ -127,7 +129,7 @@ const content: Record<Lang, { eyebrow: string; title: string; updated: string; i
       },
       {
         heading: "3. Access to the service",
-        body: "The service is accessible from a compatible iPhone. The publisher makes reasonable efforts to ensure normal access without guaranteeing continuous availability. The publisher may suspend, limit, or interrupt the service for maintenance, updates, or security.",
+        body: "The app is intended for people aged 17 and over. The service is accessible from a compatible iPhone. The publisher makes reasonable efforts to ensure normal access without guaranteeing continuous availability. The publisher may suspend, limit, or interrupt the service for maintenance, updates, or security.",
       },
       {
         heading: "4. Terms of use",
@@ -145,7 +147,9 @@ const content: Record<Lang, { eyebrow: string; title: string; updated: string; i
       },
       {
         heading: "6. METABO+ subscription",
-        body: "Some features are available under a paid METABO+ offer. Prices, durations, billing terms, renewal, and cancellation are described at the time of subscription via the App Store. Subscriptions via Apple are subject to App Store rules and conditions.",
+        body: "Apple bills monthly or annual subscriptions at the price shown before confirmation. Subscriptions renew automatically unless cancelled. On iPhone, open Settings → your name → Subscriptions → METABO AI. Deleting the app does not cancel your subscription. ",
+        linkText: "Manage or cancel METABO+ with Apple",
+        linkHref: "https://apps.apple.com/account/subscriptions",
       },
       {
         heading: "7. Information provided by the app",

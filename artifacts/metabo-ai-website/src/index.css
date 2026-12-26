@@ -62,7 +62,7 @@
   --accent: 209 26% 48%;
   --accent-foreground: 0 0% 100%;
 
-  --app-font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --app-font-sans: 'Inter Variable', system-ui, -apple-system, sans-serif;
   --app-font-serif: Georgia, serif;
   --app-font-mono: Menlo, monospace;
   --radius: 0.625rem;

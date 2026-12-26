@@ -24,10 +24,10 @@ const content = {
   fr: {
     eyebrow: "METABO AI",
     title: "Mentions légales",
-    updated: "Dernière mise à jour : 26 mars 2026",
+    updated: "Dernière mise à jour : 26 décembre 2026",
     publisherHeading: "Éditeur du site",
     publisher: [
-      "ELA UMUT",
+      "Umut ELA — EI",
       "23 boulevard Charles Gautier",
       "44800 Saint-Herblain",
       "France",
@@ -36,16 +36,6 @@ const content = {
     email: "support@metabo-ai.com",
     siret: "48245759500049",
     hostingHeading: "Hébergement",
-    // ─── À METTRE À JOUR selon l'hébergeur final ────────────────────────────
-    // Option A — Vercel :
-    //   hostingName: "Vercel Inc.",
-    //   hostingAddress: ["340 Pine Street, Suite 900", "San Francisco, CA 94104", "États-Unis"],
-    //   hostingUrl: "https://vercel.com",
-    // Option B — Netlify :
-    //   hostingName: "Netlify, Inc.",
-    //   hostingAddress: ["44 Montgomery Street, Suite 300", "San Francisco, CA 94104", "États-Unis"],
-    //   hostingUrl: "https://www.netlify.com",
-    // ────────────────────────────────────────────────────────────────────────
     hostingName: "Vercel Inc.",
     hostingAddress: ["440 N Barranca Ave #4133", "Covina, CA 91723", "États-Unis"],
     hostingUrl: "https://vercel.com",
@@ -63,10 +53,10 @@ const content = {
   en: {
     eyebrow: "METABO AI",
     title: "Legal Notice",
-    updated: "Last updated: March 26, 2026",
+    updated: "Last updated: December 26, 2026",
     publisherHeading: "Website publisher",
     publisher: [
-      "ELA UMUT",
+      "Umut ELA — EI",
       "23 boulevard Charles Gautier",
       "44800 Saint-Herblain",
       "France",
@@ -75,16 +65,6 @@ const content = {
     email: "support@metabo-ai.com",
     siret: "48245759500049",
     hostingHeading: "Hosting",
-    // ─── UPDATE THIS BLOCK based on final hosting provider ──────────────────
-    // Option A — Vercel:
-    //   hostingName: "Vercel Inc.",
-    //   hostingAddress: ["340 Pine Street, Suite 900", "San Francisco, CA 94104", "United States"],
-    //   hostingUrl: "https://vercel.com",
-    // Option B — Netlify:
-    //   hostingName: "Netlify, Inc.",
-    //   hostingAddress: ["44 Montgomery Street, Suite 300", "San Francisco, CA 94104", "United States"],
-    //   hostingUrl: "https://www.netlify.com",
-    // ────────────────────────────────────────────────────────────────────────
     hostingName: "Vercel Inc.",
     hostingAddress: ["440 N Barranca Ave #4133", "Covina, CA 91723", "United States"],
     hostingUrl: "https://vercel.com",
@@ -149,7 +129,7 @@ export default function LegalPage({ lang, toggleLang }: LegalPageProps) {
                 {lang === "fr" ? "E-mail : " : "Email: "}
                 <a href={`mailto:${c.email}`} style={{ color: "#5B7C99", textDecoration: "none" }}>{c.email}</a>
               </p>
-              <p style={{ ...fieldStyle, margin: 0 }}>SIRET : {c.siret}</p>
+              <p style={{ ...fieldStyle, margin: 0 }}>SIREN (RNE) : {c.siret.slice(0, 9)} · SIRET : {c.siret}</p>
             </div>
           </div>
 
@@ -165,7 +145,7 @@ export default function LegalPage({ lang, toggleLang }: LegalPageProps) {
 
           <div style={{ borderTop: "1px solid rgba(91,124,153,0.1)" }} />
 
-          {/* Hosting — UPDATE THIS BLOCK after choosing Vercel or Netlify */}
+          {/* Hosting */}
           <div>
             <h2 style={{ fontSize: 17, fontWeight: 700, color: "hsl(215 25% 18%)", marginBottom: 14, letterSpacing: "-0.01em" }}>
               {c.hostingHeading}
@@ -183,6 +163,11 @@ export default function LegalPage({ lang, toggleLang }: LegalPageProps) {
               {c.hostingAddress.map((line, i) => (
                 <p key={i} style={{ ...fieldStyle, margin: 0 }}>{line}</p>
               ))}
+              <p style={fieldStyle}>
+                {lang === "fr" ? "Téléphone publié par Vercel (service juridique DMCA) " : "Vercel published phone (DMCA legal contact) "}
+                <a href="tel:+15592887060">+1 559 288 7060</a>{" · "}
+                <a href="https://vercel.com/legal/dmca-policy">Source</a>
+              </p>
             </div>
           </div>
 
@@ -194,6 +179,10 @@ export default function LegalPage({ lang, toggleLang }: LegalPageProps) {
               {c.intellectualPropertyHeading}
             </h2>
             <p style={fieldStyle}>{c.intellectualProperty}</p>
+            <p style={fieldStyle}>
+              {lang === "fr" ? "Les marques et ressources tierces restent soumises aux droits de leurs titulaires. " : "Third-party marks and assets remain subject to their owners’ rights. "}
+              <a href="/inter-license.txt">Inter · SIL Open Font License 1.1</a>
+            </p>
           </div>
 
           <div style={{ borderTop: "1px solid rgba(91,124,153,0.1)" }} />

@@ -119,7 +119,7 @@ export const translations = {
     privacy: {
       title: "Tes mesures Santé sont analysées sur ton iPhone",
       subtitle: "Aucun compte METABO requis.",
-      body: "Tes mesures Santé ne sont pas transmises aux services de publicité ou de gestion des achats. La version gratuite peut afficher des annonces. Notre politique explique les données techniques et les informations d’abonnement traitées par nos prestataires.",
+      body: "Tes mesures Santé ne sont pas transmises aux services de publicité ou de gestion des achats. Les anciennes versions avec publicité peuvent afficher des annonces Google. Notre politique explique les données techniques et les informations d’abonnement traitées par nos prestataires.",
       link: "Lire la politique de confidentialité",
     },
     footer: {
@@ -247,7 +247,7 @@ export const translations = {
     privacy: {
       title: "Health measurements are analyzed on your iPhone",
       subtitle: "No METABO account required.",
-      body: "Your Health measurements are not shared with advertising or purchase services. The free version may display ads. Our policy explains how providers process technical and subscription information.",
+      body: "Your Health measurements are not shared with advertising or purchase services. Older ad-supported versions may show Google ads. Our policy explains how providers process technical and subscription information.",
       link: "Read the privacy policy",
     },
     footer: {
